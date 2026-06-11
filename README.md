@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Age Calculator App
 
-## Getting Started
+A simple Next.js application that computes a user's current age from a birth date input. The app includes a clean UI and a serverless API endpoint for performing the age calculation.
 
-First, run the development server:
+## Features
+
+- Calculate age based on a user-provided birth date
+- Built with Next.js app router
+- Serverless API route at `app/api/age/route.js`
+- Responsive UI and modern React architecture
+
+## Project Structure
+
+- `app/page.tsx` - user-facing page and age input form
+- `app/layout.tsx` - application layout and metadata
+- `app/api/age/route.js` - API route that calculates age
+- `app/globals.css` - global styles
+- `public/` - static assets folder
+
+## Requirements
+
+- Node.js 18 or newer
+- npm, Yarn, or pnpm
+
+## Setup
+
+1. Clone or copy the repository.
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+> Use `yarn install` or `pnpm install` if you prefer those package managers.
+
+## Run Locally
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open `http://localhost:3000` in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Enter your birth date in the form.
+2. Submit the form to calculate your age.
+3. The result is returned from the backend API and displayed on the page.
 
-## Learn More
+## API Endpoint
 
-To learn more about Next.js, take a look at the following resources:
+The application exposes a serverless API at:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `POST /api/age`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This endpoint accepts a date value and returns the calculated age in JSON format.
 
-## Deploy on Vercel
+## Production Build
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Build the application for production:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+```
+
+Start the production server:
+
+```bash
+npm start
+```
+
+## Deployment
+
+This app can be deployed to any Next.js hosting provider, including Vercel, Netlify, and Azure Static Web Apps.
+
+### Deploy to Vercel
+
+1. Install the Vercel CLI if needed:
+
+```bash
+npm install -g vercel
+```
+
+2. Deploy the app:
+
+```bash
+vercel
+```
+
+## Notes
+
+- The age calculation logic is implemented in `app/api/age/route.js`.
+- The UI is implemented with the Next.js app router and modern React.
+
+## License
+
+Use this project as needed and customize the README for your distribution or licensing preferences.
